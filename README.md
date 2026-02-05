@@ -1,10 +1,10 @@
-# 🧮 Mini Proyectos en Python
+Proyectos en Python
 
 Este repositorio contiene tres ejercicios realizados en Python, diseñados para practicar estructuras de control, bucles, manejo de errores, funciones e interacción con el usuario.
 
 ---
 
-## 📘 1. Calculadora Interactiva
+## 1. Calculadora Interactiva
 
 La calculadora permite al usuario realizar operaciones matemáticas básicas:
 
@@ -18,7 +18,7 @@ La calculadora permite al usuario realizar operaciones matemáticas básicas:
 
 ---
 
-## ✂️ 2. Piedra, Papel o Tijeras
+## 2. Piedra, Papel o Tijeras
 
 Juego clásico del usuario contra la computadora.  
 La IA elige movimientos al azar y el juego continúa hasta que alguien llega a **3 puntos**.
@@ -32,7 +32,7 @@ La IA elige movimientos al azar y el juego continúa hasta que alguien llega a *
 - Finaliza cuando el usuario o la IA llega a 3 puntos.
 ---
 
-## 🔢 3. Juego: Adivinar el Número
+## 3. Juego: Adivinar el Número
 
 El usuario debe adivinar un número generado aleatoriamente por la computadora.  
 Incluye tres niveles de dificultad.
@@ -50,12 +50,4 @@ Incluye tres niveles de dificultad.
 - Cuenta los intentos realizados.
 - Finaliza cuando el usuario acierta.
 
----
 
-## ▶️ Cómo ejecutar los programas
-
-1. Asegúrate de tener **Python 3** instalado.
-2. Ejecuta cualquier script con el comando:
-
-```bash
-python nombre_del_archivo.py
